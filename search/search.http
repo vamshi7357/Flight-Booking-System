@@ -1,0 +1,6 @@
+@search_HostAddress = http://localhost:5204
+
+GET {{search_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

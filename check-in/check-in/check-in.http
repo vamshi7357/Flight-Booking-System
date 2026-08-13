@@ -1,0 +1,6 @@
+@check_in_HostAddress = http://localhost:5011
+
+GET {{check_in_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

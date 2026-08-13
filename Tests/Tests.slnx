@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="../Auth/Auth.csproj" />
+  <Project Path="../booking/booking.csproj" />
+  <Project Path="../check-in/check-in.csproj" />
+  <Project Path="../payment/payment.csproj" />
+  <Project Path="../search/search.csproj" />
+  <Project Path="Auth.Tests/Auth.Tests.csproj" />
+  <Project Path="booking.Tests/booking.Tests.csproj" />
+  <Project Path="checkin.Tests/checkin.Tests.csproj" />
+  <Project Path="payment.Tests/payment.Tests.csproj" />
+  <Project Path="search.Tests/search.Tests.csproj" />
+</Solution>
